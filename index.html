@@ -216,7 +216,11 @@
     .founding-card-label {
       font-family: var(--font-display); font-size: 0.68rem; font-weight: 600;
       letter-spacing: var(--track-label); text-transform: uppercase;
-      color: var(--silver-dim); margin-bottom: 1.8rem;
+      color: var(--silver-dim); margin-bottom: 0.6rem;
+    }
+
+    .founding-amount-note {
+      font-size: 0.84rem; color: var(--silver); margin-bottom: 1.8rem;
     }
 
     .founding-card-perks { list-style: none; margin-bottom: 2rem; }
@@ -491,8 +495,9 @@
     </div>
 
     <div class="founding-card">
-      <div class="founding-price">$50 <span>USD</span></div>
-      <div class="founding-card-label">One-time founding contribution</div>
+      <div class="founding-price">$50+ <span>USD</span></div>
+      <div class="founding-card-label">One time founding contribution</div>
+      <p class="founding-amount-note">$50 minimum. Choose a larger amount at checkout.</p>
       <ul class="founding-card-perks">
         <li>Early platform access before 2027 public launch</li>
         <li>Name in the CivicLens Founding Supporter credits</li>
@@ -679,7 +684,7 @@
     });
   }
 
-  document.querySelectorAll(input[type=email]).forEach(input => {
+  document.querySelectorAll('input[type="email"]').forEach(input => {
     input.addEventListener('keydown', e => {
       if (e.key === 'Enter') {
         e.preventDefault();
